@@ -30,7 +30,7 @@ to the one on the DevPortal:
 *	**Why do you only have an SDK in Python?**
 
 	We're actively working on more languages and extensions. You can see our
-	roadmap on the [Dev Portal](http://dev.splunk.com)
+	roadmap on the [Dev Portal](http://dev.splunk.com).
 
 *	**I have another question you didn't think about!**
 
