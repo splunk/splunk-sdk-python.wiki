@@ -34,4 +34,4 @@ to the one on the DevPortal:
 
 *	**I have another question you didn't think about!**
 
-	Great! Please [[get in touch with us|Contact Us]]
+	Great! Please [[get in touch with us|Contact Us]].
