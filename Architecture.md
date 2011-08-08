@@ -117,20 +117,20 @@ svc.indexes.create("my_index")
 These sets of classes encapsulate functionality common to different
 kinds of Splunk REST resources. 
 
-##### `Endpoint`
+##### `Endpoint` class
 
 The `Endpoint` class provides common functions relevant to all REST
 endpoints. It "wraps" over the path, and provides methods to execute
 `GET` and `POST` HTTP requests against that path.
 
-##### `Entity`
+##### `Entity` class
 
 The `Entity` class is a subclass of `Endpoint`, and provides functions
 that implement the Splunk "entity" protocol. This includes the 
 ability to read properties of the entity, update properties, read
 metadata, and so on.
 
-##### `Collection`
+##### `Collection` class
 
 Similar to the `Endpoint` class, the `Collection` class is subclass
 of `Endpoint`, and provides functions that implement the Splunk
