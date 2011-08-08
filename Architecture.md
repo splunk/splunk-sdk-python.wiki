@@ -37,7 +37,7 @@ exception. The exception will include a great of useful information:
 * Splunk-supplied error message
 * The actual response body
 
-### Custon HTTP request handlers
+### Custom HTTP request handlers
 
 The Python SDK provides a default HTTP request handler. The handler will,
 given a dictionary containing the HTTP method, URL, headers and body, make
