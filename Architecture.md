@@ -117,7 +117,7 @@ svc.indexes.create("my_index")
 These sets of classes encapsulate functionality common to different
 kinds of Splunk REST resources. 
 
-#### `Endpoint` class
+### `Endpoint` class
 
 The `Endpoint` class provides common functions relevant to all REST
 endpoints. It "wraps" over the path, and provides methods to execute
