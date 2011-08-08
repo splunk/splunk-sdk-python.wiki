@@ -13,10 +13,8 @@ raw HTTP. While you are still free to make the raw HTTP calls yourself, the
 	will become `https://localhost:8089/servicesNS/-/-/search/jobs`). It will do
 	this based on simple rules and the namespace information that is supplied
 	to it during creation. 
-
 * 	It can perform the `login` operation for you, remember your session key,
 	and always append the `Authorization` header to every request.
-
 *	It will handle certificates for `HTTPS` access if specified.
 
 The `binding` layer is divided into a few components:
@@ -62,7 +60,6 @@ def my_custom_handler(url, message, **kwargs):
 
 ctx = splunk.binding.Context(..., handler=my_custom_handler)
 ```
-
 We have written several examples of custom handlers, which you can find
 here: 
 https://github.com/splunk/splunk-sdk-python/tree/master/examples/handlers
@@ -82,7 +79,6 @@ has a few benefits:
 * 	Consistent access to Splunk resources. For example, whether you
 	want to access `apps` or `users`, the code and capabilities are
 	mostly the same to list, add, remove and update.
-
 *	Useful abstractions on top of the REST API. For example, you
 	can easily use the `receivers/simple` endpoint by just
 	getting the index you want to submit to:
@@ -105,13 +101,11 @@ the following code would be sufficient:
 svc = splunk.client.connect(...)
 print svc.apps.list()
 ```
-
 Similarily, if you wanted to create a new index:
 
 ```python
 svc.indexes.create("my_index")
 ```
-
 ### `Endpoint`, `Entity` and `Collection` classes
 
 These sets of classes encapsulate functionality common to different
