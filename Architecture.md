@@ -69,7 +69,7 @@ https://github.com/splunk/splunk-sdk-python/tree/master/examples/handlers
 
 ## Client Layer
 
-What the `binding` layer is to HTTP the `client` layer is to the Splunk
+What the `binding` layer is to HTTP the `client` (`splunk.client`) layer is to the Splunk
 REST API. It provides a **stateless*, Pythonic approach to accessing the
 various endpoints exposed by the REST API. The `client` layer sits
 on top of the `binding` layer, and uses its HTTP capabilities to easily
@@ -87,8 +87,10 @@ has a few benefits:
 	can easily use the `receivers/simple` endpoint by just
 	getting the index you want to submit to:
 
-		index = service.indexes["my_index"]
-		index.submit("some event", sourcetype="myevent")
+	```python
+	index = service.indexes["my_index"]
+	index.submit("some event", sourcetype="myevent")
+	```
 
 The `client` layer is divided into a few components:
 
@@ -115,20 +117,20 @@ svc.indexes.create("my_index")
 These sets of classes encapsulate functionality common to different
 kinds of Splunk REST resources. 
 
-#### `Endpoint`
+##### `Endpoint`
 
 The `Endpoint` class provides common functions relevant to all REST
 endpoints. It "wraps" over the path, and provides methods to execute
 `GET` and `POST` HTTP requests against that path.
 
-#### `Entity`
+##### `Entity`
 
 The `Entity` class is a subclass of `Endpoint`, and provides functions
 that implement the Splunk "entity" protocol. This includes the 
 ability to read properties of the entity, update properties, read
 metadata, and so on.
 
-#### `Collection
+##### `Collection`
 
 Similar to the `Endpoint` class, the `Collection` class is subclass
 of `Endpoint`, and provides functions that implement the Splunk
