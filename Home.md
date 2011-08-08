@@ -1,11 +1,11 @@
 # Splunk Python SDK
 
-[[Architecture]]
+#### [[Architecture]]
 
-[[Branching Model]]
+#### [[Branching Model]]
 
-[[Splunk Python SDK in Real Projects|Real Projects]]
+#### [[Splunk Python SDK in Real Projects|Real Projects]]
 
-[[Frequently Asked Questions|FAQ]]
+#### [[Frequently Asked Questions|FAQ]]
 
-[[Contact Us]]
+#### [[Contact Us]]
