@@ -123,14 +123,14 @@ The `Endpoint` class provides common functions relevant to all REST
 endpoints. It "wraps" over the path, and provides methods to execute
 `GET` and `POST` HTTP requests against that path.
 
-#### `Entity` class
+### `Entity` class
 
 The `Entity` class is a subclass of `Endpoint`, and provides functions
 that implement the Splunk "entity" protocol. This includes the 
 ability to read properties of the entity, update properties, read
 metadata, and so on.
 
-#### `Collection` class
+### `Collection` class
 
 Similar to the `Endpoint` class, the `Collection` class is subclass
 of `Endpoint`, and provides functions that implement the Splunk
