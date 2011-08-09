@@ -8,12 +8,11 @@ You can always reach us on devinfo@splunk.com.
 
 ## Twitter
 
-Our Twitter account is [@splunkdev](http://twitter.com/splunkdev)
+Our Twitter account is **COMING SOON**
 
 ## Google Groups
 
-We have a Google Group for the Dev Platform community at 
-[splunkdev@googlegroups.com](https://groups.google.com/forum/#!forum/splunkdev)
+We have a Google Group for the Dev Platform community at **COMING SOON**
 
 This is where we expect most discussion of the Splunk Dev Platform to happen.
 
