@@ -25,7 +25,7 @@ StackOverflow-type questions.
 
 ## Blog
 
-You cna find our blog here: [Splunk Dev Blog](http://blogs.splunk.com/dev/)
+You can find our blog here: [Splunk Dev Blog](http://blogs.splunk.com/dev/)
 
 ## Bugs
 
