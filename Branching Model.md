@@ -26,7 +26,7 @@ and what it means to those working with the SDK.
 
 * 	`develop`: this is the branch where active work for the next release is.
 	It should be generally stable, and if you're actively working on developing
-	the Python SDK or want the latest and greatest, this is where you want to
+	the Splunk Python SDK or want the latest and greatest, this is where you want to
 	be.
 
 * 	`feature/*`: these are "topic" branches, where larger features or 
