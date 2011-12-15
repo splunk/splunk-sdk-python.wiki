@@ -1,11 +1,11 @@
 # Frequently Asked Questions
 
-_NOTE: this page is meant to serve as a FAQ specifically for the Python SDK.
+_NOTE: this page is meant to serve as a FAQ specifically for the Splunk Python SDK.
 For a more general FAQ about the Splunk Dev Platform in general, please refer
 to the one on the DevPortal: 
 [General FAQ](http://dev.splunk.com/view/SP-CAAADRT)_
 
-* 	**Can I contribute to the Python SDK?**
+* 	**Can I contribute to the Splunk Python SDK?**
 
 	Unfortunately, not at the moment. When this changes, we'll make an
 	announcement.
@@ -24,13 +24,8 @@ to the one on the DevPortal:
 
 * 	**Where can I get the latest and greatest bits?**
 
-	They will most likely be in our `develop` branch. Please refer to our
+	They will most likely be in our `develop` branch. Refer to our
 	[[Branching Model]] page to understand how we're working.
-
-*	**Why do you only have an SDK in Python?**
-
-	We're actively working on more languages and extensions. You can see our
-	roadmap on the [Dev Portal](http://dev.splunk.com).
 
 *	**I have another question you didn't think about!**
 
