@@ -5,7 +5,7 @@ the most part independent, and can be used independently.
 
 ## Binding Layer
 
-The `binding` layer (`splunk.binding`) represents a very thin abstraction over
+The `binding` layer (`splunklib.binding`) represents a very thin abstraction over
 raw HTTP. While you are still free to make the raw HTTP calls yourself, the
 `binding` layer gives you several useful pieces of functionality:
 
@@ -58,7 +58,7 @@ supply your custom handler. It would look something like the following:
 def my_custom_handler(url, message, **kwargs):
 	# do some custom HTTP handling here
 
-ctx = splunk.binding.Context(..., handler=my_custom_handler)
+ctx = splunklib.binding.Context(..., handler=my_custom_handler)
 ```
 We have written several examples of custom handlers, which you can find
 here: 
@@ -66,14 +66,14 @@ https://github.com/splunk/splunk-sdk-python/tree/master/examples/handlers
 
 ## Client Layer
 
-What the `binding` layer is to HTTP the `client` (`splunk.client`) layer is to the Splunk
-REST API. It provides a **stateless*, Pythonic approach to accessing the
-various endpoints exposed by the REST API. The `client` layer sits
-on top of the `binding` layer, and uses its HTTP capabilities to easily
+What the `binding` layer is to HTTP the `client` (`splunklib.client`) layer 
+is to the Splunk REST API. It provides a **stateless*, Pythonic approach to 
+accessing the various endpoints exposed by the REST API. The `client` layer 
+sits on top of the `binding` layer, and uses its HTTP capabilities to easily
 access the REST API.
 
 Again, while you could easily rebuild the `client` layer with the 
-capbilities exposed in `splunk.binding`, the current implementation
+capbilities exposed in `splunklib.binding`, the current implementation
 has a few benefits:
 
 * 	Consistent access to Splunk resources. For example, whether you
@@ -92,13 +92,13 @@ The `client` layer is divided into a few components:
 
 ### `Service` class
 
-The `Service` class inherits from `splunk.binding.Context`, and provides
+The `Service` class inherits from `splunklib.binding.Context`, and provides
 utility functions to access specific parts of the Splunk REST API. For
 example, should you want to get a list of installed apps on Splunk,
 the following code would be sufficient:
 
 ```python
-svc = splunk.client.connect(...)
+svc = splunklib.client.connect(...)
 print svc.apps.list()
 ```
 Similarily, if you wanted to create a new index:
@@ -142,15 +142,15 @@ endpoints. For example, as noted above, we have added the
 
 ## Results
 
-The `splunk.results` module provides a Splunk-specific streaming XML
+The `splunklib.results` module provides a Splunk-specific streaming XML
 reader. It abstracts over the details of the Splunk XML responses,
 and provides a Pythonic way to access the stream of data. The best
 way to understand it is an example:
 
 ```python
-service = splunk.client.connect(...)
+service = splunklib.client.connect(...)
 job = service.jobs.create("search index=myindex | stats count by sourcetype", exec_mode="blocking")
-reader = splunk.results.ResultsReader(job.results())
+reader = splunklib.results.ResultsReader(job.results())
 
 for kind, result in reader:
 	if kind == results.RESULT:
