@@ -7,8 +7,9 @@ to the one on the DevPortal:
 
 * 	**Can I contribute to the Splunk Python SDK?**
 
-	Unfortunately, not at the moment. When this changes, we'll make an
-	announcement.
+	Yes! If you want to make a code contribution, please visit the 
+        [Open Source](http://dev.splunk.com/view/opensource/SP-CAAAEDM)
+        page for more information.
 
 *	**I found a bug, what should I do?**
 
