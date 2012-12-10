@@ -31,6 +31,9 @@ these steps are only meant to be taken by the SDK maintainers.
     * `python setup.py register sdist upload`
     * It will ask you for login info, which you can find on the
       internal [ESWiki](http://eswiki.splunk.com/Python_SDK_Release).
+* Delete the release branch:
+    * `git push origin :release/1.0`
+    * `git branch -d release/1.0`
 * Hand off to marketing to announce. See next section.
 
 ### Announce!
