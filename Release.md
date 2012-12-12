@@ -6,8 +6,10 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Prerequisites
 
-* Run test suite on full supported test matrix.
 * Update changelog.
+* Run test suite on full test matrix.
+* Run all examples.
+* Run all dev.splunk.com code samples.
 
 ### Release Steps
 
