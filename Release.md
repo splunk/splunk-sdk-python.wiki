@@ -38,7 +38,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git branch -d release/1.0`
 * Verify with Docs team that:
     * Dev Portal updates are ready to be pushed.
-    * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.* Hand off to marketing to announce. See next section.
+    * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
+* Hand off to marketing to announce. See next section.
 
 ### Announce!
 
