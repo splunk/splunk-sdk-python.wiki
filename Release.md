@@ -6,6 +6,9 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Prerequisites
 
+* Read through all of these release instructions.
+    * Update if necessary. (For example, the version numbers will need updating.)
+    * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Run test suite on full test matrix.
 * Run all examples.
