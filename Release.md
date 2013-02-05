@@ -42,6 +42,8 @@ these steps are only meant to be taken by the SDK maintainers.
 * Delete the release branch:
     * `git push origin :release/1.0`
     * `git branch -d release/1.0`
+* Sanity check that released version works:
+    * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Verify with Docs team that:
     * Dev Portal updates are ready to be pushed.
     * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
