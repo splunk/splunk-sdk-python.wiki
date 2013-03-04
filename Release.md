@@ -45,7 +45,9 @@ these steps are only meant to be taken by the SDK maintainers.
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Verify with Docs team that:
-    * Dev Portal updates are ready to be pushed.
+    * Readme is ready. For point releases, the version number needs to be updated at a minimum.
+    * Changelog is ready, includes a list of changes for the current version.
+    * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page needs to be updated at a minimum.
     * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
 * Hand off to marketing to announce. See next section.
 
