@@ -44,7 +44,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git branch -d release/1.0`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
-* Send the SDK ZIP file to your Docs team.
+* Create a ZIP of the SDK and send it to your Docs team:
     * Docs team will get the SDK files posted to Dev Portal.
 * Verify with Docs team that:
     * The SDK download files have been posted.
