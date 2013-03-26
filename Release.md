@@ -45,10 +45,10 @@ these steps are only meant to be taken by the SDK maintainers.
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file has the current version (for example, splunk-splunk-sdk-python-1.0.zip).
-    * Docs team will get the SDK files posted to Dev Portal.
+    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-python-1.0.zip).
+    * Docs team will get the ZIP file posted to Dev Portal.
 * Verify with Docs team that:
-    * The SDK download files have been posted.
+    * The ZIP file has been posted.
     * Readme is ready. For point releases, the version number needs to be updated at a minimum.
     * Changelog is ready, includes a list of changes for the current version.
     * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page and download links need to be updated at the very least.
