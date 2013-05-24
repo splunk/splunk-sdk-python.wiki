@@ -47,12 +47,13 @@ these steps are only meant to be taken by the SDK maintainers.
 * Create a ZIP of the SDK and send it to your Docs team:
     * Make sure the file reflects the current version (for example, splunk-splunk-sdk-python-1.0.zip).
     * Docs team will get the ZIP file posted to Dev Portal.
-* Verify with Docs team that:
-    * The ZIP file has been posted.
-    * Readme is ready. For point releases, the version number needs to be updated at a minimum.
-    * Changelog is ready, includes a list of changes for the current version.
-    * Dev Portal updates are ready to be pushed. For point releases, the "What's new" page and download links need to be updated at the very least.
-    * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
+* Work with Docs team to:
+    * Post ZIP file.
+    * Update Readme. For point releases, the version number needs to be updated at a minimum.
+    * Update Changelog, includes a list of changes for the current version.
+    * Push Dev Portal updates. For point releases, the "What's new" page and download links need to be updated at the very least.
+    * Publish updated API Reference (docs.splunk.com/Documentation/SDK).
+    * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Hand off to marketing to announce. See next section.
 
 ### Announce!
