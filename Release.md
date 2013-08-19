@@ -11,6 +11,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Run test suite on full test matrix.
+* Install `random_numbers.spl` and `github_forks.spl` (found in `build/` after running `python setup.py dist` on the respository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit). Add a new data input for both kinds, and check that they generate events by running the search "*" with time range "Real time (all time)".
 * Run all examples.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
