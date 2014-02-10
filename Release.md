@@ -41,7 +41,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * It will ask you for login info, which you can find on the
       internal [ESWiki](http://eswiki.splunk.com/Python_SDK_Release).
 * Delete the release branch:
-    * `git push origin release/1.2.1`
+    * `git push origin :release/1.2.1`
     * `git branch -d release/1.2.1`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
