@@ -19,11 +19,11 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
+* Update the version number in `splunklib/__init__.py`.
 * Create release branch off of develop (`release/1.2.3`)
     * `git checkout develop`
     * `git pull`
     * `git checkout -b release/1.2.3`
-* Update the version number in `splunk/__init__.py`.
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM and in a clean virtualenv.
     * Run test suite.
