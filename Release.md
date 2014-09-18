@@ -16,6 +16,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
     * (Exception: The "promises-old" branch in the JavaScript SDK should be retained for the time being.)
+* Ensure that all .rst files in the the docs directory include any new APIs added for this release.
 
 ### Release Steps
 
