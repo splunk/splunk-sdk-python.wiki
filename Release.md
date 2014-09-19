@@ -29,6 +29,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM and in a clean virtualenv.
     * Run test suite.
     * Run the SDK examples.
+* Make sure the docs are up to date, [more info internally on Confluence](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
 * Merge to `master` locally. Ensure the commit message is "Release 1.2.3".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.2.3" release/1.2.3`
