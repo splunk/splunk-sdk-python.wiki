@@ -1,11 +1,11 @@
 # Frequently Asked Questions
 
-_NOTE: this page is meant to serve as a FAQ specifically for the Splunk Python SDK.
+_NOTE: this page is meant to serve as a FAQ specifically for the Splunk SDK for Python.
 For a more general FAQ about the Splunk Dev Platform in general, please refer
 to the one on the DevPortal: 
 [General FAQ](http://dev.splunk.com/view/SP-CAAADRT)_
 
-* 	**Can I contribute to the Splunk Python SDK?**
+* 	**Can I contribute to the Splunk SDK for Python?**
 
 	Yes! If you want to make a code contribution, please visit the 
         [Open Source](http://dev.splunk.com/view/opensource/SP-CAAAEDM)
