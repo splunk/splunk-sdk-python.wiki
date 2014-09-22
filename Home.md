@@ -1,4 +1,4 @@
-# Splunk Python SDK
+# Splunk SDK for Python
 
 ### [[Architecture]]
 
