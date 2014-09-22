@@ -1,7 +1,7 @@
 # Python SDK Branching Model
 
 This page aims to give users and developers a basic overview of the branching
-system we're using as we continue development on the Splunk Python SDK. While
+system we're using as we continue development on the Splunk SDK for Python. While
 we will attempt to follow it as closely as possible, this document serves as
 a description of __guidelines__ rather than a description of __rules__.
 
@@ -26,7 +26,7 @@ and what it means to those working with the SDK.
 
 * 	`develop`: this is the branch where active work for the next release is.
 	It should be generally stable, and if you're actively working on developing
-	the Splunk Python SDK or want the latest and greatest, this is where you want to
+	the Splunk SDK for Python or want the latest and greatest, this is where you want to
 	be.
 
 * 	`feature/*`: these are "topic" branches, where larger features or 
