@@ -1,4 +1,4 @@
-# Splunk Python SDK Release Instructions
+# Splunk SDK for Python Release Instructions
 
 These are instructions on the various steps necessary to cut out a new
 release of the Splunk Python SDK. Even though the instructions are public,
