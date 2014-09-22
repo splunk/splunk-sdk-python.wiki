@@ -1,6 +1,6 @@
 # Python SDK Architecture
 
-The Splunk Python SDK is architected in a layered approach. Each module is for
+The Splunk SDK for Python is architected in a layered approach. Each module is for
 the most part independent, and can be used independently.
 
 ## Binding Layer
@@ -27,7 +27,7 @@ URLs and make HTTP requests.
 
 ### 'HTTPError' exception
 
-The Python SDK exposes HTTP errors as HTTPError exceptions. When we receive any 
+The Splunk SDK for Python exposes HTTP errors as HTTPError exceptions. When we receive any 
 response code that is greater or equal to `400`, we will throw an HTTPError 
 exception. The exception will include a great of useful information:
 
@@ -39,7 +39,7 @@ exception. The exception will include a great of useful information:
 
 ### Custom HTTP request handlers
 
-The Python SDK provides a default HTTP request handler. The handler will,
+The Splunk SDK for Python provides a default HTTP request handler. The handler will,
 given a dictionary containing the HTTP method, URL, headers and body, make
 an HTTP request to the specified URL.
 
