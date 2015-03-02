@@ -20,7 +20,7 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Update the version number in `splunklib/__init__.py`.
+* Update the version number in `splunklib/__init__.py` and `readme.md`.
 * Create release branch off of develop (`release/1.3.1`)
     * `git checkout develop`
     * `git pull`
