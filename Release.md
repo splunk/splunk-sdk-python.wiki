@@ -58,6 +58,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * Publish updated API Reference (docs.splunk.com/Documentation/SDK).
     * Create both MD5 and SHA-512 hashes from *final* ZIP download. Docs will contact the Web team to upload these files.
 * Hand off to marketing to announce. See next section.
+* **Update the internal version of the SDK**
 
 ### Announce!
 
