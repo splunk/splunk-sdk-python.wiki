@@ -8,6 +8,7 @@ these steps are only meant to be taken by the SDK maintainers.
 
 * Read through all of these release instructions.
     * Update if necessary. (For example, the version numbers will need updating.)
+    * Especially make sure to update the SDK version in the user agent set in binding.py
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Run test suite on full test matrix - [partially documented on the internal Confluence](https://confluence.splunk.com/pages/viewpage.action?pageId=21529644).
