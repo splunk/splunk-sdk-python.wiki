@@ -13,8 +13,8 @@ raw HTTP. While you are still free to make the raw HTTP calls yourself, the
 	will become `https://localhost:8089/servicesNS/-/-/search/jobs`). It will do
 	this based on simple rules and the namespace information that is supplied
 	to it during creation. 
-* 	It can perform the `login` operation for you, remember your session key,
-	and always append the `Authorization` header to every request.
+* 	It can perform the `login` operation for you, remember your session key (and cookies if Splunk 6.2+ as of v1.4.0 of the SDK),
+	and append the `Authorization` header or `Cookie` header to every request.
 *	It will handle certificates for `HTTPS` access if specified.
 
 The `binding` layer is divided into a few components:
@@ -22,7 +22,7 @@ The `binding` layer is divided into a few components:
 ### `Context` class
 
 This is the main piece of functionality in the `binding` layer. It is a utility
-class that will remember your username/password/session key, as well as construct
+class that will remember your username/password/session key (and cookies if Splunk 6.2+ as of v1.4.0 of the SDK), as well as construct
 URLs and make HTTP requests.
 
 ### 'HTTPError' exception
