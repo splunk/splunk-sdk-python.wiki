@@ -40,6 +40,11 @@ these steps are only meant to be taken by the SDK maintainers.
     | stats mean(word_count) stdev(word_count)
     ````
 
+    ````
+    | inputlookup tweets | countmatches fieldname=word_count pattern="\\w+" text
+    | sum total=word_counts word_count
+    ````
+
 * Run all examples.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
