@@ -44,7 +44,6 @@ these steps are only meant to be taken by the SDK maintainers.
     | inputlookup tweets | countmatches fieldname=word_count pattern="\\w+" text
     | sum total=word_counts word_count
     ````
-
 * Run all examples.
 * Run all dev.splunk.com code samples.
 * Remove old temporary branches. This includes feature branches, old release branches, and most branches that have been merged to develop.
@@ -54,10 +53,10 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Release Steps
 
 * Update the version number in `splunklib/__init__.py`, `readme.md`, and the user agent string at the bottom of `binding.py`.
-* Create release branch off of develop (`release/1.4.0`)
+* Create release branch off of develop (`release/1.5.0`)
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.4.0`
+    * `git checkout -b release/1.5.0`
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM and in a clean virtualenv.
     * Run test suite.
