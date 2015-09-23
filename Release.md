@@ -17,12 +17,13 @@ these steps are only meant to be taken by the SDK maintainers.
   * For `searchcommands_app`, verify that each of these commands produces sensible results:
 
     ````
-    | inputlookup tweets | countmatches fieldname=word_count pattern="\\w+" text
+    | inputlookup tweets 
+    | countmatches fieldname=word_count pattern="\\w+" text
     ````
  
     ````
-    | generatetext text="Hello world! How the heck are you?" count=6 \
-        | filter predicate="(long(_serial) & 1) == 0" map="_raw = _raw.replace('world', 'Splunk')"
+    | generatetext text="Hello world! How the heck are you?" count=6
+    | filter predicate="(long(_serial) & 1) == 0" map="_raw = _raw.replace('world', 'Splunk')"
     ````
  
     ````
