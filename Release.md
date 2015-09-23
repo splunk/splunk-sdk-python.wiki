@@ -15,16 +15,20 @@ these steps are only meant to be taken by the SDK maintainers.
 * Install `random_numbers.spl`, `github_forks.spl`, and `searchcommands_app.tar.gz` (found in `build/` after running `python setup.py dist` on the respository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit).
   * For each of the `random_numbers` and `github` apps, add a new data input for both kinds, and check that they generate events by running the search "*" with time range "Real time (all time)".
   * For `searchcommands_app`, verify that each of these commands produces sensible results:
+
     ````
     | inputlookup tweets | countmatches fieldname=word_count pattern="\\w+" text
     ````
+ 
     ````
     | generatetext text="Hello world! How the heck are you?" count=6 \
         | filter predicate="(long(_serial) & 1) == 0" map="_raw = _raw.replace('world', 'Splunk')"
     ````
+ 
     ````
     | generatetext count=10 text="Hello world!"
     ````
+ 
     ````
     | pypygeneratetext count=10 text="Hello world!"
     ````
