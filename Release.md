@@ -53,21 +53,21 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Release Steps
 
 * Update the version number in `splunklib/__init__.py`, `readme.md`, `examples/searchcommands_app/setup.py`, and the user agent string at the bottom of `binding.py`.
-* Create release branch off of develop (`release/1.6.1`)
+* Create release branch off of develop (`release/1.6.2`)
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.6.1`
+    * `git checkout -b release/1.6.2`
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM and in a clean virtualenv.
     * Run test suite.
     * Run the SDK examples.
 * Make sure the docs are up to date, [more info internally on Confluence](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
-* Merge to `master` locally. Ensure the commit message is "Release 1.6.1".
+* Merge to `master` locally. Ensure the commit message is "Release 1.6.2".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.6.1" release/1.6.1`
-* Tag the above commit as `1.6.1`.
-    * `git tag 1.6.1`
-* Push the `master` and the `1.6.1` tag to GitHub.
+    * `git merge --no-ff -m "Release 1.6.2" release/1.6.2`
+* Tag the above commit as `1.6.2`.
+    * `git tag 1.6.2`
+* Push the `master` and the `1.6.2` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload to PyPI:
@@ -75,12 +75,12 @@ these steps are only meant to be taken by the SDK maintainers.
     * It will ask you for login info, which you can find on the
       internal [Confluence](https://confluence.splunk.com/display/PROD/Python+SDK+Release).
 * Delete the release branch:
-    * `git push origin :release/1.6.1`
-    * `git branch -d release/1.6.1`
+    * `git push origin :release/1.6.2`
+    * `git branch -d release/1.6.2`
 * Sanity check that released version works:
     * *Check with the Product Manager for what should be done here. (And update this bullet with the decision!)*
 * Create a ZIP of the SDK and send it to your Docs team:
-    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-python-1.6.1.zip).
+    * Make sure the file reflects the current version (for example, splunk-splunk-sdk-python-1.6.2.zip).
     * Docs team will get the ZIP file posted to Dev Portal.
 * Work with Docs team to:
     * Post ZIP file.
