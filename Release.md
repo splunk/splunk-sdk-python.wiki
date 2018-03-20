@@ -23,7 +23,7 @@ these steps are only meant to be taken by the SDK maintainers.
  
     ````
     | generatetext text="Hello world! How the heck are you?" count=6
-    | filter predicate="(long(_serial) & 1) == 0" map="_raw = _raw.replace('world', 'Splunk')"
+    | filter predicate="(long(_serial) & 1) == 0" update="_raw = _raw.replace('world', 'Splunk')"
     ````
  
     ````
