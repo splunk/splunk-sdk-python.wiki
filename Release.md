@@ -51,21 +51,21 @@ these steps are only meant to be taken by the SDK maintainers.
 ### Release Steps
 
 * Update the version number in `splunklib/__init__.py`, `readme.md`, `examples/searchcommands_app/setup.py`, and the user agent string at the bottom of `binding.py`.
-* Create release branch off of develop (`release/1.6.2`)
+* Create release branch off of develop (`release/1.6.4`)
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.6.2`
+    * `git checkout -b release/1.6.4`
 * Make sure the version number change didn't break anything:
     * Install the SDK in a clean VM and in a clean virtualenv.
-    * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-python) to run tests against the `release/1.6.2` branch.
+    * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-python) to run tests against the `release/1.6.4` branch.
     * Run the SDK examples.
 * Make sure the docs are up to date, [more info internally on Confluence](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
-* Merge to `master` locally. Ensure the commit message is "Release 1.6.2".
+* Merge to `master` locally. Ensure the commit message is "Release 1.6.4".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.6.2" release/1.6.2`
-* Tag the above commit as `1.6.2`.
-    * `git tag 1.6.2`
-* Push the `master` and the `1.6.2` tag to GitHub.
+    * `git merge --no-ff -m "Release 1.6.4" release/1.6.4`
+* Tag the above commit as `1.6.4`.
+    * `git tag 1.6.4`
+* Push the `master` and the `1.6.4` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Upload to PyPI:
@@ -73,13 +73,13 @@ these steps are only meant to be taken by the SDK maintainers.
     * It will ask you for login info, which you can find on the
       internal [Confluence](https://confluence.splunk.com/display/PROD/Python+SDK+Release).
 * Delete the release branch:
-    * `git push origin :release/1.6.2`
-    * `git branch -d release/1.6.2`
+    * `git push origin :release/1.6.4`
+    * `git branch -d release/1.6.4`
 * Sanity check that released version works:
     * Run examples locally
 * Create a ZIP of the SDK and send it to your Docs team:
     * Download the ZIP from the [GitHub releases page](https://github.com/splunk/splunk-sdk-python/releases).
-    * Make sure the file reflects the current version (for example, `splunk-sdk-python-1.6.2.zip`).
+    * Make sure the file reflects the current version (for example, `splunk-sdk-python-1.6.4.zip`).
 * Work with Docs team to:
     * Post ZIP file.
     * Update Readme. For point releases, the version number needs to be updated at a minimum.
