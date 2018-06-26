@@ -69,9 +69,19 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git push origin master`
     * `git push --tags`
 * Upload to PyPI:
+    * Create a `~/.pypirc` file containing:
+    ```
+    [distutils]
+    index-servers =
+        pypi
+
+    [pypi]
+    repository: https://upload.pypi.org/legacy/
+    username: <user>
+    password: <pw>
+    ```
+    * Where `<user>` and `<pw>` can be [found here](https://secret.splunk.com/SecretServer/SecretView.aspx?secretid=4795)
     * `python setup.py register sdist bdist_egg upload`
-    * It will ask you for login info, which you can find on the
-      internal [Confluence](https://confluence.splunk.com/display/PROD/Python+SDK+Release).
 * Delete the release branch:
     * `git push origin :release/1.6.4`
     * `git branch -d release/1.6.4`
