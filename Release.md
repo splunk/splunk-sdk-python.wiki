@@ -12,7 +12,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * For updates that could apply to other SDKs as well, update the release instructions page for every other SDK.
 * Update changelog.
 * Run test suite on full test matrix - [partially documented on the internal Confluence](https://confluence.splunk.com/pages/viewpage.action?pageId=21529644).
-* Install `random_numbers.spl`, `github_forks.spl`, and `searchcommands_app.tar.gz` (found in `build/` after running `python setup.py dist` on the respository) on Linux (32-bit and 64-bit), MacOS X (64-bit), and Windows (32-bit and 64-bit).
+* Running `python setup.py dist` on the respository, this will generate the app builds in `build/` folder. Install `random_numbers.spl`, `github_forks.spl`, and `searchcommands_app.tar.gz` in enterprise Splunk UI.
   * For each of the `random_numbers` and `github` apps, add a new data input for both kinds, and check that they generate events by running the search "*" with time range "Real time (all time)".
   * For `searchcommands_app`, verify that each of these commands produces sensible results:
 
