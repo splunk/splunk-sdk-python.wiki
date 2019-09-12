@@ -81,7 +81,9 @@ these steps are only meant to be taken by the SDK maintainers.
     password: <pw>
     ```
     * Where `<user>` and `<pw>` can be [found here](https://secret.splunk.com/SecretServer/SecretView.aspx?secretid=4795)
-    * `python setup.py register sdist bdist_egg upload`
+    * `pip install twine`
+    * `python setup.py sdist`
+    * `twine upload dist/*`
 * Delete the release branch:
     * `git push origin :release/1.6.4`
     * `git branch -d release/1.6.4`
