@@ -50,7 +50,11 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Update the version number in `splunklib/__init__.py`, `readme.md`, `examples/searchcommands_app/setup.py`, and the user agent string at the bottom of `binding.py`.
+* Update the version number in 
+`splunklib/__init__.py`, 
+`README.md`, 
+`examples/searchcommands_app/setup.py`, and 
+the user agent string at the bottom of `splunklib/binding.py`.
 * Create release branch off of develop (`release/1.6.4`)
     * `git checkout develop`
     * `git pull`
