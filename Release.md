@@ -88,8 +88,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * `pip install twine`
     * `python setup.py sdist`
     * `twine upload dist/*`
-* Create the new release from the new tag here: https://github.com/splunk/splunk-sdk-python/releases
-    * Include the changelog statements in 'Write' textfield
+* Create the new release from the new tag here: [Release Tags page](https://github.com/splunk/splunk-sdk-python/tags)
+    * Include the changelog statements in 'Write' text field
 * Delete the release branch:
     * `git push origin :release/1.6.4`
     * `git branch -d release/1.6.4`
