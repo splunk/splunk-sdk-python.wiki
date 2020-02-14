@@ -63,7 +63,10 @@ these steps are only meant to be taken by the SDK maintainers.
     * Install the SDK in a clean VM and in a clean virtualenv.
     * Wait for [Travis CI](https://travis-ci.org/splunk/splunk-sdk-python) to run tests against the `release/1.6.4` branch.
     * Run the SDK examples.
-* Make sure the docs are up to date, [more info internally on Confluence](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
+* Make sure the docs are up to date
+    * Follow steps given here: [Build API docs](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
+    * Create a zip of the html folder (API docs) created in folder '/splunk-sdk-python/docs/_build' 
+    * Upload the html.zip created in the previous step to the release Jira
 * Merge to `master` locally. Ensure the commit message is "Release 1.6.4".
     * `git checkout master`
     * `git merge --no-ff -m "Release 1.6.4" release/1.6.4`
