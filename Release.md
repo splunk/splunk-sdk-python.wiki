@@ -66,6 +66,8 @@ these steps are only meant to be taken by the SDK maintainers.
 * Make sure the docs are up to date
     * Follow steps given here: [Build API docs](https://confluence.splunk.com/display/PROD/Python+SDK%3A+building+the+API+docs)
     * Create a zip of the html folder (API docs) created in folder '/splunk-sdk-python/docs/_build' 
+    * Make sure your zip file does not include an extra top-level directory. If you use the Mac OS Finder Compress feature, it will add one. Other file compression utilities, such as YemuZip, work.
+    * Make sure that your .zip file does not contain any .DS_store files. This is a hidden file that Mac OS sometimes adds when it compresses files. From the command line, navigate to the root directory, then use ls -a to list all hidden files, then delete the .DS_store file.
     * Upload the html.zip created in the previous step to the release Jira
 * Merge to `master` locally. Ensure the commit message is "Release 1.6.4".
     * `git checkout master`
