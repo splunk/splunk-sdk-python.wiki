@@ -69,35 +69,8 @@ these steps are only meant to be taken by the SDK maintainers.
     * Make sure your zip file does not include an extra top-level directory. If you use the Mac OS Finder Compress feature, it will add one. Other file compression utilities, such as YemuZip, work.
     * Make sure that your .zip file does not contain any .DS_store files. This is a hidden file that Mac OS sometimes adds when it compresses files. From the command line, navigate to the root directory, then use ls -a to list all hidden files, then delete the .DS_store file.
     * Upload the html.zip created in the previous step to the release Jira
-* Merge to `master` locally. Ensure the commit message is "Release 1.6.4".
-    * `git checkout master`
-    * `git merge --no-ff -m "Release 1.6.4" release/1.6.4`
-* Tag the above commit as `1.6.4`.
-    * `git tag 1.6.4`
-* Push the `master` and the `1.6.4` tag to GitHub.
-    * `git push origin master`
-    * `git push --tags`
-* Upload to PyPI:
-    * Create a `~/.pypirc` file containing:
-    ```
-    [distutils]
-    index-servers =
-        pypi
-
-    [pypi]
-    repository: https://upload.pypi.org/legacy/
-    username: <user>
-    password: <pw>
-    ```
-    * Where `<user>` and `<pw>` can be [found here](https://secret.splunk.com/SecretServer/SecretView.aspx?secretid=4795)
-    * `pip install twine`
-    * `python setup.py sdist`
-    * `twine upload dist/*`
-* Create the new release from the new tag here: [Release Tags page](https://github.com/splunk/splunk-sdk-python/tags)
-    * Include the changelog statements in 'Write' text field
-* Delete the release branch:
-    * `git push origin :release/1.6.4`
-    * `git branch -d release/1.6.4`
+* Put up a PR to merge from your release branch into master
+* Once the PR merges Github Actions should take care of the steps needed to tag, create a Github Release, and push to PyPI, see: https://github.com/splunk/splunk-sdk-python/blob/master/.github/workflows/release.yml
 * Sanity check that released version works:
     * Run examples locally
 * Create a ZIP of the SDK and send it to your Docs team:
