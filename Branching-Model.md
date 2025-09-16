@@ -3,16 +3,7 @@
 This page aims to give users and developers a basic overview of the branching
 system we're using as we continue development on the Splunk SDK for Python. While
 we will attempt to follow it as closely as possible, this document serves as
-a description of __guidelines__ rather than a description of __rules__.
-
-## Git Flow
-
-By and large, we are using the **Git Flow** model of branching. Rather than 
-repeating it here, you can read an excellent (and well worthwhile) description
-on the the original author's page: 
-
-* [Original Description](http://nvie.com/posts/a-successful-git-branching-model/)
-* [Git Plugin](https://github.com/nvie/gitflow)
+a description of _guidelines_ rather than a description of _rules_.
 
 ## Branches in the `splunk-sdk-python` Repository
 
@@ -21,7 +12,7 @@ and what it means to those working with the SDK.
 
 * 	`master`: this is the main branch of the repository, and is the one that
 	vistors will see when they visit the repository page on GitHub by default.
-	In general, it will __always__ reflect the most up to date release. Our
+	In general, it will _always_ reflect the most up to date release. Our
 	goal is that cloning from master should always be possible and *stable*.
 
 * 	`develop`: this is the branch where active work for the next release is.
